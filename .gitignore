@@ -1,0 +1,39 @@
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# Build / target
+target/
+build/
+
+# Logs
+.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Archives / binaries
+*.zip
+*.tar.gz
+*.rar
+*.exe
+*.msi
+
+# Java
+.classpath
+.project
+.settings/
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# Ignore local keystore / keys
+*.jks
+*.keystore
+*.pem
+*.pub
